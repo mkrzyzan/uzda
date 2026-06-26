@@ -1,0 +1,16 @@
+{
+  "name": "test-ink",
+  "module": "index.tsx",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.4.2",
+    "commander": "^15.0.0",
+    "openai": "^6.45.0"
+  }
+}
